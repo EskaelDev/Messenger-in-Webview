@@ -1,0 +1,45 @@
+{
+  "productName": "Messenger",
+  "version": "0.1.0",
+  "identifier": "com.messenger.app",
+  "build": {
+    "beforeBuildCommand": "",
+    "beforeDevCommand": "",
+    "devUrl": "http://localhost:5173",
+    "frontendDist": "../dist"
+  },
+  "app": {
+    "windows": [
+      {
+        "title": "Messenger",
+        "width": 1200,
+        "height": 800,
+        "resizable": true,
+        "fullscreen": false
+      }
+    ],
+    "security": {
+      "csp": null
+    }
+  },
+  "bundle": {
+    "active": true,
+    "targets": ["msi", "nsis", "portable", "appimage", "deb"],
+    "windows": [
+      {
+        "certificateThumbprint": null,
+        "digestAlgorithm": "sha256",
+        "signingIdentity": null,
+        "timestampUrl": ""
+      }
+    ],
+    "macOS": [
+      {
+        "certificateThumbprint": null,
+        "signingIdentity": null,
+        "provider": "Apple",
+        "providerShortId": null
+      }
+    ]
+  }
+}

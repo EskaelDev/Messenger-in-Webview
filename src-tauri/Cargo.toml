@@ -1,0 +1,8 @@
+[package]
+name = "messenger_in_webview"
+version = "0.1.0"
+authors = ["You <you@example.com>"]
+edition = "2021"
+
+[dependencies]
+tauri = { version = "1.8", features = ["api-all", "system-tray"] }
